@@ -4,7 +4,7 @@
 
 Unreal Engine 5 MVP/prototype.
 
-Instructions for the game:
+INSTRUCTIONS FOR THE GAME:
 Visit the shed on the right side when the game loads up. Press E to interact with the door, then you will find a guide note on what to do next.
 
 Playable build is available through the Google Drive link: https://drive.google.com/file/d/1Hbm6U7pZPLmu_2HMrIknjG0qbLGY9knV/view
